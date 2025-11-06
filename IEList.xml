@@ -1,0 +1,11 @@
+<site-list version="1">
+	<site url="https://vat.gov.by/">
+		<open-in>IE11</open-in>
+	</site>
+	<site url="https://lkfl.portal.nalog.gov.by">
+		<open-in>IE11</open-in>
+	</site>
+	<site url="https://e-respondent.belstat.gov.by/">
+		<open-in>IE11</open-in>
+	</site>
+</site-list>
