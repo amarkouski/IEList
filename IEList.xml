@@ -1,4 +1,4 @@
-<site-list version="1">
+<site-list version="2">
 	<site url="https://vat.gov.by/">
 		<compat-mode>IE11</compat-mode>
 		<open-in>IE11</open-in>
