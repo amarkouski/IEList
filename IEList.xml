@@ -1,11 +1,30 @@
 <site-list version="1">
 	<site url="https://vat.gov.by/">
+		<compat-mode>IE11</compat-mode>
 		<open-in>IE11</open-in>
+		<allow-redirect>true</allow-redirect>
+		<include-headers>true</include-headers>
+		<comment>Портал ЭСЧФ</comment>
 	</site>
 	<site url="https://lkfl.portal.nalog.gov.by">
+		<compat-mode>IE11</compat-mode>
 		<open-in>IE11</open-in>
+		<allow-redirect>true</allow-redirect>
+		<include-headers>true</include-headers>
+		<comment>Портал МНС</comment>
 	</site>
 	<site url="https://e-respondent.belstat.gov.by/">
+		<compat-mode>IE11</compat-mode>
 		<open-in>IE11</open-in>
+		<allow-redirect>true</allow-redirect>
+		<include-headers>true</include-headers>
+		<comment>Электронный респондент</comment>
+	</site>
+	<site url="http://report.vtoroperator.by/login/logineds">
+		<compat-mode>IE11</compat-mode>
+		<open-in>IE11</open-in>
+		<allow-redirect>true</allow-redirect>
+		<include-headers>true</include-headers>
+		<comment>Оператор вторичных материальных ресурсов</comment>
 	</site>
 </site-list>
